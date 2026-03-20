@@ -1,7 +1,7 @@
 var express = require('express');
 var router = express.Router();
 let slugify = require('slugify')
-let productSchema = require('../schemas/products')
+let productSchema = require('../models/Product')
 //mongoose --- mongoDB
 
 /* GET users listing. */
